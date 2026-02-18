@@ -39,10 +39,14 @@ function Tabbed({ content }) {
       </div>
 
       {activeTab <= 2 ? (
+<<<<<<< HEAD
         <TabContent
           item={content.at(activeTab)}
           key={content.at(activeTab).summary}
         />
+=======
+        <TabContent item={content.at(activeTab)} />
+>>>>>>> 6775c7bc865a6b342486f98dc074164d42c64de9
       ) : (
         <DifferentContent />
       )}
